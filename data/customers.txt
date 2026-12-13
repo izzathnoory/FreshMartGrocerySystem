@@ -1,0 +1,18 @@
+CUS-0001|200345857496|Nazeer Mohamed Izzath|0778596745|203/L KKP Road kalmunai:01|izzath@gmail.com|d/yTBa0pEauS9GZvBxTr4dOLaO8BYtqNAZlEplrWepg=|tpFeSa6d4DljsRJ97J617Q==|2026-12-13 01:20:56
+CUS-0002|199812345671|Amal Perera|0771234501|12 Galle Road, Colombo 03|amal.perera@gmail.com|1YUSKlXgui5x/XIZQLW2Dzf1hleCFKLvEk3Z6T0TjFo=|wpHI5r8rqZ1kPYVifbL7zQ==|2026-12-13 01:22:35
+CUS-0003|199545678912|Nimali Silva|0712345602|45 Kandy Road, Kadawatha|nimali.silva@gmail.com|vykRGrNTfHDUU1EoGEz32I2HkRLKEKQlWtPx35/1+oE=|gy+M9Lcyc7cAOIioGEbOgg==|2026-12-13 01:22:35
+CUS-0004|991234561V|Kasun Fernando|0763456703|88 Negombo Road, Wattala|kasun.fernando@gmail.com|2HAqYfBm6/HrBpDh4CbwkyJXyVuoAe00gCIFtI27le4=|cIpvFX30mwg1UFZAxWsURw==|2026-12-13 01:22:35
+CUS-0005|200123456782|Fathima Rizna|0754567804|15 Main Street, Kalmunai|fathima.rizna@gmail.com|zR9sOOa0HrHXt0HALWnriOw0BoUna1l4BFNJTwRWTnE=|RZHUG3TuQZNhtreupHL/nw==|2026-12-13 01:22:35
+CUS-0006|972345672V|Saman Kumara|0775678905|22 Matara Road, Galle|saman.kumara@gmail.com|BWCT9fim9as/X/owgt6MIN+ekL1Q3TgDs78ztQpWV5o=|GsDvCT5Swvmppm71E4cLrw==|2026-12-13 01:22:35
+CUS-0007|199934567893|Dilani Jayawardena|0716789006|104 Peradeniya Road, Kandy|dilani.j@gmail.com|JUqJ/nmotycliGEAH7s2G1vgBd2aF50o+pKCzV1CxQI=|zrML/cFhodAwnDrJ0eMYJQ==|2026-12-13 01:22:35
+CUS-0008|200045678914|Mohamed Ashfaq|0777890107|33 Beach Road, Sainthamaruthu|ashfaq.m@gmail.com|yrQI0nn0B28cNiVqRQAEiHGyJnxDYZ6Bq2ghKPFIajk=|2Gj1uyDszt1jy8d8Yl6GAA==|2026-12-13 01:22:35
+CUS-0009|963456783V|Tharindu Bandara|0768901208|76 Kurunegala Road, Dambulla|tharindu.b@gmail.com|9LPWARoAYnuMU4L+VKiKRdxweL21Zp4MXTmC2ucAun4=|ODZ+r0ir+o4JV/FlSl+tww==|2026-12-13 01:22:35
+CUS-0010|199756789015|Kavindi Senanayake|0709012309|19 Highlevel Road, Nugegoda|kavindi.s@gmail.com|MjeFpB1qVpSghFTq0yCIOl9P4HGRIcuz8Oxh5KEfXlE=|x3JCuW//uDQGGqahNKRexQ==|2026-12-13 01:22:35
+CUS-0011|200267890126|Praveen Rajapaksha|0770123410|55 Duplication Road, Colombo 04|praveen.r@gmail.com|jWyC0s9LxZUnfrubUGPOzG3vzal86Z1NxiwvF8KR3h4=|qGDdxNWP/YYk8/TPjZsVlw==|2026-12-13 01:22:35
+CUS-0012|984567894V|Ayesha Farook|0751234511|9 Mosque Road, Akkaraipattu|ayesha.f@gmail.com|1vzGmR1QjoTJmSiwmgEaRmGaxHesfBFCc2kCnN3+kkc=|P11MXae4ynHqlaYsKs1MnA==|2026-12-13 01:22:35
+CUS-0013|199678901237|Nuwan Wickramasinghe|0712345612|130 Nawala Road, Rajagiriya|nuwan.w@gmail.com|8f1u6aTZxw901TtQuTDP8TbV3pxcLCs6Um8Vkd3jrl8=|bxaelGDuEKNkPFziH0KLJQ==|2026-12-13 01:22:35
+CUS-0014|200189012348|Ishara Madushani|0763456713|64 Temple Road, Negombo|ishara.m@gmail.com|4vZ6Zl/CSyHRw8qcoGRkDaCjza+wILP7UpiGUrAyF6g=|RIxv7Wj3GEHMI6bgnLevoA==|2026-12-13 01:22:35
+CUS-0015|945678905V|Roshan De Silva|0774567814|41 Havelock Road, Colombo 05|roshan.ds@gmail.com|Ig5ysFQXEvN4YvJInVWf+S593SjIR2yFGQE0K47ivXw=|NHVrhutxkHUs9FSm2hDBHg==|2026-12-13 01:22:35
+CUS-0016|199390123459|Zainab Haleem|0755678915|28 Hospital Road, Batticaloa|zainab.h@gmail.com|Jfpmem2S1mrtFPscmE5rqJoUHeYhGMJ8fIZHZF5mu5Y=|Hu1lBL/sKmm+veh14vM+Pg==|2026-12-13 01:22:35
+CUS-0017|200311223344|Charith Asalanka|0716789016|82 Wakwella Road, Galle|charith.a@gmail.com|vn3oxUc3Gfwb2Oc6fGA8X96aWpflFjUj/OwYtYM2mpM=|TGLkOypG+nRcKQwxfaw/rw==|2026-12-13 01:22:35
+CUS-0018|637491475V|Johny Depp|0728574159|No. 07, Church Road, Nugegoda, Colombo 10250, Western Province, Sri Lanka|johny@gmail.com|ZF1d6vF0R+6f6SLMy1srcmiAE7t5oZBLTSvF9KtjCog=|MZECoJ7qk0WmfIxoRb0WfQ==|2026-12-13 02:13:41

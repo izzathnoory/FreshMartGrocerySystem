@@ -1,0 +1,1164 @@
+====================================================================
+                         FRESHMART GROCERY                          
+                   Freshness Delivered To Your Door                 
+====================================================================
+Invoice Number : INV-00036-5922
+Order ID       : ORD-00036-5922
+Invoice Date   : 2026-12-13 07:27:05
+Order Status   : Placed
+--------------------------------------------------------------------
+CUSTOMER & DELIVERY DETAILS
+Customer Name  : Johny Depp
+NIC            : 637491475V
+Contact Number : 0728574159
+Email          : johny@gmail.com
+Address        : No. 07, Church Road, Nugegoda, Colombo 10250, Western Province, Sri Lanka
+Delivery Date  : 2026-12-14
+Time Slot      : 8:00 AM - 11:00 AM
+--------------------------------------------------------------------
+ID       Product                Category        Unit(LKR)   Qty   Total(LKR)
+--------------------------------------------------------------------
+HSE003   Paper Towels (4 Ro...  Household ...    1,250.00     6     7,500.00
+HSE002   Laundry Detergent ...  Household ...    2,501.00     1     2,501.00
+--------------------------------------------------------------------
+Pricing Tier   : Household Essentials
+Product Total  : LKR    10,001.00
+Discount       : -LKR    1,000.10
+Delivery Fee   : LKR       500.00
+Tax            : LKR       900.09
+====================================================================
+FINAL PAYABLE  : LKR    10,400.99
+====================================================================
+Thank you for shopping with FreshMart!
+---END_OF_INVOICE---
+====================================================================
+                         FRESHMART GROCERY                          
+                   Freshness Delivered To Your Door                 
+====================================================================
+Invoice Number : INV-00035-4583
+Order ID       : ORD-00035-4583
+Invoice Date   : 2026-12-13 07:24:04
+Order Status   : Placed
+--------------------------------------------------------------------
+CUSTOMER & DELIVERY DETAILS
+Customer Name  : Johny Depp
+NIC            : 637491475V
+Contact Number : 0728574159
+Email          : johny@gmail.com
+Address        : No. 07, Church Road, Nugegoda, Colombo 10250, Western Province, Sri Lanka
+Delivery Date  : 2026-12-14
+Time Slot      : 8:00 AM - 11:00 AM
+--------------------------------------------------------------------
+ID       Product                Category        Unit(LKR)   Qty   Total(LKR)
+--------------------------------------------------------------------
+VEG001   Organic Carrots (5...  Vegetables         350.00    20     7,000.00
+VEG002   Fresh Tomatoes (1kg)   Vegetables         480.00     3     1,440.00
+VEG003   Red Onions (1kg)       Vegetables         520.00     3     1,560.00
+--------------------------------------------------------------------
+Pricing Tier   : Vegetables
+Product Total  : LKR    10,000.00
+Discount       : -LKR        0.00
+Delivery Fee   : LKR       300.00
+Tax            : LKR       500.00
+====================================================================
+FINAL PAYABLE  : LKR    10,800.00
+====================================================================
+Thank you for shopping with FreshMart!
+---END_OF_INVOICE---
+====================================================================
+                         FRESHMART GROCERY                          
+                   Freshness Delivered To Your Door                 
+====================================================================
+Invoice Number : INV-00034-2444
+Order ID       : ORD-00034-2444
+Invoice Date   : 2026-12-13 06:35:32
+Order Status   : Delivered
+--------------------------------------------------------------------
+CUSTOMER & DELIVERY DETAILS
+Customer Name  : Amal Perera
+NIC            : 199812345671
+Contact Number : 0771234501
+Email          : amal.perera@gmail.com
+Address        : 12 Galle Road, Colombo 03
+Delivery Date  : 2026-12-14
+Time Slot      : 11:00 AM - 2:00 PM
+--------------------------------------------------------------------
+ID       Product                Category        Unit(LKR)   Qty   Total(LKR)
+--------------------------------------------------------------------
+DRY001   Fresh Full Cream M...  Dairy              550.00    20    11,000.00
+--------------------------------------------------------------------
+Pricing Tier   : Dairy
+Product Total  : LKR    11,000.00
+Discount       : -LKR      880.00
+Delivery Fee   : LKR       400.00
+Tax            : LKR       809.60
+====================================================================
+FINAL PAYABLE  : LKR    11,329.60
+====================================================================
+Thank you for shopping with FreshMart!
+---END_OF_INVOICE---
+====================================================================
+                         FRESHMART GROCERY                          
+                   Freshness Delivered To Your Door                 
+====================================================================
+Invoice Number : INV-00033-8030
+Order ID       : ORD-00033-8030
+Invoice Date   : 2026-12-13 06:13:08
+Order Status   : Placed
+--------------------------------------------------------------------
+CUSTOMER & DELIVERY DETAILS
+Customer Name  : Amal Perera
+NIC            : 199812345671
+Contact Number : 0771234501
+Email          : amal.perera@gmail.com
+Address        : 12 Galle Road, Colombo 03
+Delivery Date  : 2026-12-14
+Time Slot      : 11:00 AM - 2:00 PM
+--------------------------------------------------------------------
+ID       Product                Category        Unit(LKR)   Qty   Total(LKR)
+--------------------------------------------------------------------
+DRY001   Fresh Full Cream M...  Dairy              550.00     6     3,300.00
+--------------------------------------------------------------------
+Pricing Tier   : Dairy
+Product Total  : LKR     3,300.00
+Discount       : -LKR        0.00
+Delivery Fee   : LKR       400.00
+Tax            : LKR       264.00
+====================================================================
+FINAL PAYABLE  : LKR     3,964.00
+====================================================================
+Thank you for shopping with FreshMart!
+---END_OF_INVOICE---
+====================================================================
+                         FRESHMART GROCERY                          
+                   Freshness Delivered To Your Door                 
+====================================================================
+Invoice Number : INV-00032-5188
+Order ID       : ORD-00032-5188
+Invoice Date   : 2026-12-13 05:01:55
+Order Status   : Out for Delivery
+--------------------------------------------------------------------
+CUSTOMER & DELIVERY DETAILS
+Customer Name  : Johny Depp
+NIC            : 637491475V
+Contact Number : 0728574159
+Email          : johny@gmail.com
+Address        : No. 07, Church Road, Nugegoda, Colombo 10250, Western Province, Sri Lanka
+Delivery Date  : 2026-12-14
+Time Slot      : 8:00 AM - 11:00 AM
+--------------------------------------------------------------------
+ID       Product                Category        Unit(LKR)   Qty   Total(LKR)
+--------------------------------------------------------------------
+VEG002   Fresh Tomatoes (1kg)   Vegetables         480.00    12     5,760.00
+VEG003   Red Onions (1kg)       Vegetables         520.00    12     6,240.00
+--------------------------------------------------------------------
+Pricing Tier   : Vegetables
+Product Total  : LKR    12,000.00
+Discount       : -LKR      600.00
+Delivery Fee   : LKR       300.00
+Tax            : LKR       570.00
+====================================================================
+FINAL PAYABLE  : LKR    12,270.00
+====================================================================
+Thank you for shopping with FreshMart!
+---END_OF_INVOICE---
+====================================================================
+                         FRESHMART GROCERY                          
+                   Freshness Delivered To Your Door                 
+====================================================================
+Invoice Number : INV-00031-7233
+Order ID       : ORD-00031-7233
+Invoice Date   : 2026-12-13 04:52:37
+Order Status   : Cancelled
+--------------------------------------------------------------------
+CUSTOMER & DELIVERY DETAILS
+Customer Name  : Johny Depp
+NIC            : 637491475V
+Contact Number : 0728574159
+Email          : johny@gmail.com
+Address        : No. 07, Church Road, Nugegoda, Colombo 10250, Western Province, Sri Lanka
+Delivery Date  : 2026-12-14
+Time Slot      : 8:00 AM - 11:00 AM
+--------------------------------------------------------------------
+ID       Product                Category        Unit(LKR)   Qty   Total(LKR)
+--------------------------------------------------------------------
+DRY001   Fresh Full Cream M...  Dairy              550.00     6     3,300.00
+DRY002   Cheddar Cheese Blo...  Dairy            1,450.00     6     8,700.00
+--------------------------------------------------------------------
+Pricing Tier   : Dairy
+Product Total  : LKR    12,000.00
+Discount       : -LKR      960.00
+Delivery Fee   : LKR       400.00
+Tax            : LKR       883.20
+====================================================================
+FINAL PAYABLE  : LKR    12,323.20
+====================================================================
+Thank you for shopping with FreshMart!
+---END_OF_INVOICE---
+====================================================================
+                         FRESHMART GROCERY                          
+                   Freshness Delivered To Your Door                 
+====================================================================
+Invoice Number : INV-00030-1068
+Order ID       : ORD-00030-1068
+Invoice Date   : 2026-12-13 03:45:31
+Order Status   : Delivered
+--------------------------------------------------------------------
+CUSTOMER & DELIVERY DETAILS
+Customer Name  : Johny Depp
+NIC            : 637491475V
+Contact Number : 0728574159
+Email          : johny@gmail.com
+Address        : No. 07, Church Road, Nugegoda, Colombo 10250, Western Province, Sri Lanka
+Delivery Date  : 2026-12-14
+Time Slot      : 11:00 AM - 2:00 PM
+--------------------------------------------------------------------
+ID       Product                Category        Unit(LKR)   Qty   Total(LKR)
+--------------------------------------------------------------------
+VEG002   Fresh Tomatoes (1kg)   Vegetables         480.00    12     5,760.00
+VEG003   Red Onions (1kg)       Vegetables         520.00    12     6,240.00
+--------------------------------------------------------------------
+Pricing Tier   : Vegetables
+Product Total  : LKR    12,000.00
+Discount       : -LKR      600.00
+Delivery Fee   : LKR       300.00
+Tax            : LKR       570.00
+====================================================================
+FINAL PAYABLE  : LKR    12,270.00
+====================================================================
+Thank you for shopping with FreshMart!
+---END_OF_INVOICE---
+====================================================================
+                         FRESHMART GROCERY                          
+                   Freshness Delivered To Your Door                 
+====================================================================
+Invoice Number : INV-00029-9041
+Order ID       : ORD-00029-9041
+Invoice Date   : 2026-12-13 03:38:19
+Order Status   : Cancelled
+--------------------------------------------------------------------
+CUSTOMER & DELIVERY DETAILS
+Customer Name  : Johny Depp
+NIC            : 637491475V
+Contact Number : 0728574159
+Email          : johny@gmail.com
+Address        : No. 07, Church Road, Nugegoda, Colombo 10250, Western Province, Sri Lanka
+Delivery Date  : 2026-12-14
+Time Slot      : 8:00 AM - 11:00 AM
+--------------------------------------------------------------------
+ID       Product                Category        Unit(LKR)   Qty   Total(LKR)
+--------------------------------------------------------------------
+HSE003   Paper Towels (4 Ro...  Household ...    1,250.00     8    10,000.00
+--------------------------------------------------------------------
+Pricing Tier   : Household Essentials
+Product Total  : LKR    10,000.00
+Discount       : -LKR        0.00
+Delivery Fee   : LKR       500.00
+Tax            : LKR     1,000.00
+====================================================================
+FINAL PAYABLE  : LKR    11,500.00
+====================================================================
+Thank you for shopping with FreshMart!
+---END_OF_INVOICE---
+====================================================================
+                         FRESHMART GROCERY                          
+                   Freshness Delivered To Your Door                 
+====================================================================
+Invoice Number : INV-00028-7634
+Order ID       : ORD-00028-7634
+Invoice Date   : 2026-12-13 03:31:37
+Order Status   : Delivered
+--------------------------------------------------------------------
+CUSTOMER & DELIVERY DETAILS
+Customer Name  : Johny Depp
+NIC            : 637491475V
+Contact Number : 0728574159
+Email          : johny@gmail.com
+Address        : No. 07, Church Road, Nugegoda, Colombo 10250, Western Province, Sri Lanka
+Delivery Date  : 2026-12-14
+Time Slot      : 8:00 AM - 11:00 AM
+--------------------------------------------------------------------
+ID       Product                Category        Unit(LKR)   Qty   Total(LKR)
+--------------------------------------------------------------------
+VEG001   Organic Carrots (5...  Vegetables         350.00     7     2,450.00
+DRY002   Cheddar Cheese Blo...  Dairy            1,450.00     7    10,150.00
+--------------------------------------------------------------------
+Pricing Tier   : Dairy
+Product Total  : LKR    12,600.00
+Discount       : -LKR    1,008.00
+Delivery Fee   : LKR       400.00
+Tax            : LKR       927.36
+====================================================================
+FINAL PAYABLE  : LKR    12,919.36
+====================================================================
+Thank you for shopping with FreshMart!
+---END_OF_INVOICE---
+====================================================================
+                         FRESHMART GROCERY                          
+                   Freshness Delivered To Your Door                 
+====================================================================
+Invoice Number : INV-00027-3447
+Order ID       : ORD-00027-3447
+Invoice Date   : 2026-12-13 02:50:43
+Order Status   : Placed
+--------------------------------------------------------------------
+CUSTOMER & DELIVERY DETAILS
+Customer Name  : Johny Depp
+NIC            : 637491475V
+Contact Number : 0728574159
+Email          : johny@gmail.com
+Address        : No. 07, Church Road, Nugegoda, Colombo 10250, Western Province, Sri Lanka
+Delivery Date  : 2026-12-16
+Time Slot      : 2:00 PM - 5:00 PM
+--------------------------------------------------------------------
+ID       Product                Category        Unit(LKR)   Qty   Total(LKR)
+--------------------------------------------------------------------
+FRT002   Red Apples (6 Pack)    Fruits           1,150.00     3     3,450.00
+--------------------------------------------------------------------
+Pricing Tier   : Fruits
+Product Total  : LKR     3,450.00
+Discount       : -LKR        0.00
+Delivery Fee   : LKR       350.00
+Tax            : LKR       172.50
+====================================================================
+FINAL PAYABLE  : LKR     3,972.50
+====================================================================
+Thank you for shopping with FreshMart!
+---END_OF_INVOICE---
+====================================================================
+                         FRESHMART GROCERY                          
+                   Freshness Delivered To Your Door                 
+====================================================================
+Invoice Number : INV-00026-9808
+Order ID       : ORD-00026-9808
+Invoice Date   : 2026-12-13 01:45:29
+Order Status   : Out for Delivery
+--------------------------------------------------------------------
+CUSTOMER & DELIVERY DETAILS
+Customer Name  : Tharindu Bandara
+NIC            : 963456783V
+Contact Number : 0768901208
+Email          : tharindu.b@gmail.com
+Address        : 76 Kurunegala Road, Dambulla
+Delivery Date  : 2026-12-25
+Time Slot      : 8:00 AM - 11:00 AM
+--------------------------------------------------------------------
+ID       Product                Category        Unit(LKR)   Qty   Total(LKR)
+--------------------------------------------------------------------
+HSE002   Laundry Detergent ...  Household ...    2,200.00     2     4,400.00
+VEG001   Organic Carrots (5...  Vegetables         350.00     2       700.00
+--------------------------------------------------------------------
+Pricing Tier   : Household Essentials
+Product Total  : LKR     5,100.00
+Discount       : -LKR        0.00
+Delivery Fee   : LKR       500.00
+Tax            : LKR       510.00
+====================================================================
+FINAL PAYABLE  : LKR     6,110.00
+====================================================================
+Thank you for shopping with FreshMart!
+---END_OF_INVOICE---
+====================================================================
+                         FRESHMART GROCERY                          
+                   Freshness Delivered To Your Door                 
+====================================================================
+Invoice Number : INV-00025-9801
+Order ID       : ORD-00025-9801
+Invoice Date   : 2026-12-13 01:45:29
+Order Status   : Cancelled
+--------------------------------------------------------------------
+CUSTOMER & DELIVERY DETAILS
+Customer Name  : Mohamed Ashfaq
+NIC            : 200045678914
+Contact Number : 0777890107
+Email          : ashfaq.m@gmail.com
+Address        : 33 Beach Road, Sainthamaruthu
+Delivery Date  : 2026-12-24
+Time Slot      : 5:00 PM - 8:00 PM
+--------------------------------------------------------------------
+ID       Product                Category        Unit(LKR)   Qty   Total(LKR)
+--------------------------------------------------------------------
+DRY001   Fresh Full Cream M...  Dairy              550.00     8     4,400.00
+--------------------------------------------------------------------
+Pricing Tier   : Dairy
+Product Total  : LKR     4,400.00
+Discount       : -LKR        0.00
+Delivery Fee   : LKR       400.00
+Tax            : LKR       352.00
+====================================================================
+FINAL PAYABLE  : LKR     5,152.00
+====================================================================
+Thank you for shopping with FreshMart!
+---END_OF_INVOICE---
+====================================================================
+                         FRESHMART GROCERY                          
+                   Freshness Delivered To Your Door                 
+====================================================================
+Invoice Number : INV-00024-9787
+Order ID       : ORD-00024-9787
+Invoice Date   : 2026-12-13 01:45:29
+Order Status   : Delivered
+--------------------------------------------------------------------
+CUSTOMER & DELIVERY DETAILS
+Customer Name  : Dilani Jayawardena
+NIC            : 199934567893
+Contact Number : 0716789006
+Email          : dilani.j@gmail.com
+Address        : 104 Peradeniya Road, Kandy
+Delivery Date  : 2026-12-27
+Time Slot      : 2:00 PM - 5:00 PM
+--------------------------------------------------------------------
+ID       Product                Category        Unit(LKR)   Qty   Total(LKR)
+--------------------------------------------------------------------
+FRT002   Red Apples (6 Pack)    Fruits           1,150.00     3     3,450.00
+--------------------------------------------------------------------
+Pricing Tier   : Fruits
+Product Total  : LKR     3,450.00
+Discount       : -LKR        0.00
+Delivery Fee   : LKR       350.00
+Tax            : LKR       172.50
+====================================================================
+FINAL PAYABLE  : LKR     3,972.50
+====================================================================
+Thank you for shopping with FreshMart!
+---END_OF_INVOICE---
+====================================================================
+                         FRESHMART GROCERY                          
+                   Freshness Delivered To Your Door                 
+====================================================================
+Invoice Number : INV-00023-9778
+Order ID       : ORD-00023-9778
+Invoice Date   : 2026-12-13 01:45:29
+Order Status   : Out for Delivery
+--------------------------------------------------------------------
+CUSTOMER & DELIVERY DETAILS
+Customer Name  : Saman Kumara
+NIC            : 972345672V
+Contact Number : 0775678905
+Email          : saman.kumara@gmail.com
+Address        : 22 Matara Road, Galle
+Delivery Date  : 2026-12-23
+Time Slot      : 11:00 AM - 2:00 PM
+--------------------------------------------------------------------
+ID       Product                Category        Unit(LKR)   Qty   Total(LKR)
+--------------------------------------------------------------------
+VEG002   Fresh Tomatoes (1kg)   Vegetables         480.00     6     2,880.00
+--------------------------------------------------------------------
+Pricing Tier   : Vegetables
+Product Total  : LKR     2,880.00
+Discount       : -LKR        0.00
+Delivery Fee   : LKR       300.00
+Tax            : LKR       144.00
+====================================================================
+FINAL PAYABLE  : LKR     3,324.00
+====================================================================
+Thank you for shopping with FreshMart!
+---END_OF_INVOICE---
+====================================================================
+                         FRESHMART GROCERY                          
+                   Freshness Delivered To Your Door                 
+====================================================================
+Invoice Number : INV-00022-9774
+Order ID       : ORD-00022-9774
+Invoice Date   : 2026-12-13 01:45:29
+Order Status   : Placed
+--------------------------------------------------------------------
+CUSTOMER & DELIVERY DETAILS
+Customer Name  : Fathima Rizna
+NIC            : 200123456782
+Contact Number : 0754567804
+Email          : fathima.rizna@gmail.com
+Address        : 15 Main Street, Kalmunai
+Delivery Date  : 2026-12-26
+Time Slot      : 8:00 AM - 11:00 AM
+--------------------------------------------------------------------
+ID       Product                Category        Unit(LKR)   Qty   Total(LKR)
+--------------------------------------------------------------------
+HSE001   Dishwashing Liquid...  Household ...      680.00     3     2,040.00
+HSE002   Laundry Detergent ...  Household ...    2,200.00     1     2,200.00
+--------------------------------------------------------------------
+Pricing Tier   : Household Essentials
+Product Total  : LKR     4,240.00
+Discount       : -LKR        0.00
+Delivery Fee   : LKR       500.00
+Tax            : LKR       424.00
+====================================================================
+FINAL PAYABLE  : LKR     5,164.00
+====================================================================
+Thank you for shopping with FreshMart!
+---END_OF_INVOICE---
+====================================================================
+                         FRESHMART GROCERY                          
+                   Freshness Delivered To Your Door                 
+====================================================================
+Invoice Number : INV-00021-9762
+Order ID       : ORD-00021-9762
+Invoice Date   : 2026-12-13 01:45:29
+Order Status   : Cancelled
+--------------------------------------------------------------------
+CUSTOMER & DELIVERY DETAILS
+Customer Name  : Kasun Fernando
+NIC            : 991234561V
+Contact Number : 0763456703
+Email          : kasun.fernando@gmail.com
+Address        : 88 Negombo Road, Wattala
+Delivery Date  : 2026-12-22
+Time Slot      : 5:00 PM - 8:00 PM
+--------------------------------------------------------------------
+ID       Product                Category        Unit(LKR)   Qty   Total(LKR)
+--------------------------------------------------------------------
+DRY002   Cheddar Cheese Blo...  Dairy            1,450.00     3     4,350.00
+--------------------------------------------------------------------
+Pricing Tier   : Dairy
+Product Total  : LKR     4,350.00
+Discount       : -LKR        0.00
+Delivery Fee   : LKR       400.00
+Tax            : LKR       348.00
+====================================================================
+FINAL PAYABLE  : LKR     5,098.00
+====================================================================
+Thank you for shopping with FreshMart!
+---END_OF_INVOICE---
+====================================================================
+                         FRESHMART GROCERY                          
+                   Freshness Delivered To Your Door                 
+====================================================================
+Invoice Number : INV-00020-9738
+Order ID       : ORD-00020-9738
+Invoice Date   : 2026-12-13 01:45:29
+Order Status   : Delivered
+--------------------------------------------------------------------
+CUSTOMER & DELIVERY DETAILS
+Customer Name  : Nimali Silva
+NIC            : 199545678912
+Contact Number : 0712345602
+Email          : nimali.silva@gmail.com
+Address        : 45 Kandy Road, Kadawatha
+Delivery Date  : 2026-12-25
+Time Slot      : 2:00 PM - 5:00 PM
+--------------------------------------------------------------------
+ID       Product                Category        Unit(LKR)   Qty   Total(LKR)
+--------------------------------------------------------------------
+FRT001   Cavendish Bananas ...  Fruits             420.00     7     2,940.00
+--------------------------------------------------------------------
+Pricing Tier   : Fruits
+Product Total  : LKR     2,940.00
+Discount       : -LKR        0.00
+Delivery Fee   : LKR       350.00
+Tax            : LKR       147.00
+====================================================================
+FINAL PAYABLE  : LKR     3,437.00
+====================================================================
+Thank you for shopping with FreshMart!
+---END_OF_INVOICE---
+====================================================================
+                         FRESHMART GROCERY                          
+                   Freshness Delivered To Your Door                 
+====================================================================
+Invoice Number : INV-00019-9724
+Order ID       : ORD-00019-9724
+Invoice Date   : 2026-12-13 01:45:29
+Order Status   : Out for Delivery
+--------------------------------------------------------------------
+CUSTOMER & DELIVERY DETAILS
+Customer Name  : Amal Perera
+NIC            : 199812345671
+Contact Number : 0771234501
+Email          : amal.perera@gmail.com
+Address        : 12 Galle Road, Colombo 03
+Delivery Date  : 2026-12-21
+Time Slot      : 11:00 AM - 2:00 PM
+--------------------------------------------------------------------
+ID       Product                Category        Unit(LKR)   Qty   Total(LKR)
+--------------------------------------------------------------------
+VEG003   Red Onions (1kg)       Vegetables         520.00     5     2,600.00
+--------------------------------------------------------------------
+Pricing Tier   : Vegetables
+Product Total  : LKR     2,600.00
+Discount       : -LKR        0.00
+Delivery Fee   : LKR       300.00
+Tax            : LKR       130.00
+====================================================================
+FINAL PAYABLE  : LKR     3,030.00
+====================================================================
+Thank you for shopping with FreshMart!
+---END_OF_INVOICE---
+====================================================================
+                         FRESHMART GROCERY                          
+                   Freshness Delivered To Your Door                 
+====================================================================
+Invoice Number : INV-00018-9717
+Order ID       : ORD-00018-9717
+Invoice Date   : 2026-12-13 01:45:29
+Order Status   : Placed
+--------------------------------------------------------------------
+CUSTOMER & DELIVERY DETAILS
+Customer Name  : Amal Perera
+NIC            : 199812345671
+Contact Number : 0771234501
+Email          : amal.perera@gmail.com
+Address        : 12 Galle Road, Colombo 03
+Delivery Date  : 2026-12-24
+Time Slot      : 8:00 AM - 11:00 AM
+--------------------------------------------------------------------
+ID       Product                Category        Unit(LKR)   Qty   Total(LKR)
+--------------------------------------------------------------------
+HSE003   Paper Towels (4 Ro...  Household ...    1,250.00     4     5,000.00
+--------------------------------------------------------------------
+Pricing Tier   : Household Essentials
+Product Total  : LKR     5,000.00
+Discount       : -LKR        0.00
+Delivery Fee   : LKR       500.00
+Tax            : LKR       500.00
+====================================================================
+FINAL PAYABLE  : LKR     6,000.00
+====================================================================
+Thank you for shopping with FreshMart!
+---END_OF_INVOICE---
+====================================================================
+                         FRESHMART GROCERY                          
+                   Freshness Delivered To Your Door                 
+====================================================================
+Invoice Number : INV-00017-9696
+Order ID       : ORD-00017-9696
+Invoice Date   : 2026-12-13 01:45:29
+Order Status   : Delivered
+--------------------------------------------------------------------
+CUSTOMER & DELIVERY DETAILS
+Customer Name  : Charith Asalanka
+NIC            : 200311223344
+Contact Number : 0716789016
+Email          : charith.a@gmail.com
+Address        : 82 Wakwella Road, Galle
+Delivery Date  : 2026-12-20
+Time Slot      : 5:00 PM - 8:00 PM
+--------------------------------------------------------------------
+ID       Product                Category        Unit(LKR)   Qty   Total(LKR)
+--------------------------------------------------------------------
+DRY001   Fresh Full Cream M...  Dairy              550.00     7     3,850.00
+--------------------------------------------------------------------
+Pricing Tier   : Dairy
+Product Total  : LKR     3,850.00
+Discount       : -LKR        0.00
+Delivery Fee   : LKR       400.00
+Tax            : LKR       308.00
+====================================================================
+FINAL PAYABLE  : LKR     4,558.00
+====================================================================
+Thank you for shopping with FreshMart!
+---END_OF_INVOICE---
+====================================================================
+                         FRESHMART GROCERY                          
+                   Freshness Delivered To Your Door                 
+====================================================================
+Invoice Number : INV-00016-9685
+Order ID       : ORD-00016-9685
+Invoice Date   : 2026-12-13 01:45:29
+Order Status   : Out for Delivery
+--------------------------------------------------------------------
+CUSTOMER & DELIVERY DETAILS
+Customer Name  : Zainab Haleem
+NIC            : 199390123459
+Contact Number : 0755678915
+Email          : zainab.h@gmail.com
+Address        : 28 Hospital Road, Batticaloa
+Delivery Date  : 2026-12-23
+Time Slot      : 2:00 PM - 5:00 PM
+--------------------------------------------------------------------
+ID       Product                Category        Unit(LKR)   Qty   Total(LKR)
+--------------------------------------------------------------------
+FRT002   Red Apples (6 Pack)    Fruits           1,150.00     4     4,600.00
+--------------------------------------------------------------------
+Pricing Tier   : Fruits
+Product Total  : LKR     4,600.00
+Discount       : -LKR        0.00
+Delivery Fee   : LKR       350.00
+Tax            : LKR       230.00
+====================================================================
+FINAL PAYABLE  : LKR     5,180.00
+====================================================================
+Thank you for shopping with FreshMart!
+---END_OF_INVOICE---
+====================================================================
+                         FRESHMART GROCERY                          
+                   Freshness Delivered To Your Door                 
+====================================================================
+Invoice Number : INV-00015-9680
+Order ID       : ORD-00015-9680
+Invoice Date   : 2026-12-13 01:45:29
+Order Status   : Placed
+--------------------------------------------------------------------
+CUSTOMER & DELIVERY DETAILS
+Customer Name  : Roshan De Silva
+NIC            : 945678905V
+Contact Number : 0774567814
+Email          : roshan.ds@gmail.com
+Address        : 41 Havelock Road, Colombo 05
+Delivery Date  : 2026-12-19
+Time Slot      : 11:00 AM - 2:00 PM
+--------------------------------------------------------------------
+ID       Product                Category        Unit(LKR)   Qty   Total(LKR)
+--------------------------------------------------------------------
+VEG001   Organic Carrots (5...  Vegetables         350.00     6     2,100.00
+--------------------------------------------------------------------
+Pricing Tier   : Vegetables
+Product Total  : LKR     2,100.00
+Discount       : -LKR        0.00
+Delivery Fee   : LKR       300.00
+Tax            : LKR       105.00
+====================================================================
+FINAL PAYABLE  : LKR     2,505.00
+====================================================================
+Thank you for shopping with FreshMart!
+---END_OF_INVOICE---
+====================================================================
+                         FRESHMART GROCERY                          
+                   Freshness Delivered To Your Door                 
+====================================================================
+Invoice Number : INV-00014-9670
+Order ID       : ORD-00014-9670
+Invoice Date   : 2026-12-13 01:45:29
+Order Status   : Cancelled
+--------------------------------------------------------------------
+CUSTOMER & DELIVERY DETAILS
+Customer Name  : Ishara Madushani
+NIC            : 200189012348
+Contact Number : 0763456713
+Email          : ishara.m@gmail.com
+Address        : 64 Temple Road, Negombo
+Delivery Date  : 2026-12-22
+Time Slot      : 8:00 AM - 11:00 AM
+--------------------------------------------------------------------
+ID       Product                Category        Unit(LKR)   Qty   Total(LKR)
+--------------------------------------------------------------------
+HSE001   Dishwashing Liquid...  Household ...      680.00     6     4,080.00
+--------------------------------------------------------------------
+Pricing Tier   : Household Essentials
+Product Total  : LKR     4,080.00
+Discount       : -LKR        0.00
+Delivery Fee   : LKR       500.00
+Tax            : LKR       408.00
+====================================================================
+FINAL PAYABLE  : LKR     4,988.00
+====================================================================
+Thank you for shopping with FreshMart!
+---END_OF_INVOICE---
+====================================================================
+                         FRESHMART GROCERY                          
+                   Freshness Delivered To Your Door                 
+====================================================================
+Invoice Number : INV-00013-9660
+Order ID       : ORD-00013-9660
+Invoice Date   : 2026-12-13 01:45:29
+Order Status   : Delivered
+--------------------------------------------------------------------
+CUSTOMER & DELIVERY DETAILS
+Customer Name  : Nuwan Wickramasinghe
+NIC            : 199678901237
+Contact Number : 0712345612
+Email          : nuwan.w@gmail.com
+Address        : 130 Nawala Road, Rajagiriya
+Delivery Date  : 2026-12-18
+Time Slot      : 5:00 PM - 8:00 PM
+--------------------------------------------------------------------
+ID       Product                Category        Unit(LKR)   Qty   Total(LKR)
+--------------------------------------------------------------------
+FRT002   Red Apples (6 Pack)    Fruits           1,150.00     3     3,450.00
+--------------------------------------------------------------------
+Pricing Tier   : Fruits
+Product Total  : LKR     3,450.00
+Discount       : -LKR        0.00
+Delivery Fee   : LKR       350.00
+Tax            : LKR       172.50
+====================================================================
+FINAL PAYABLE  : LKR     3,972.50
+====================================================================
+Thank you for shopping with FreshMart!
+---END_OF_INVOICE---
+====================================================================
+                         FRESHMART GROCERY                          
+                   Freshness Delivered To Your Door                 
+====================================================================
+Invoice Number : INV-00012-9653
+Order ID       : ORD-00012-9653
+Invoice Date   : 2026-12-13 01:45:29
+Order Status   : Out for Delivery
+--------------------------------------------------------------------
+CUSTOMER & DELIVERY DETAILS
+Customer Name  : Ayesha Farook
+NIC            : 984567894V
+Contact Number : 0751234511
+Email          : ayesha.f@gmail.com
+Address        : 9 Mosque Road, Akkaraipattu
+Delivery Date  : 2026-12-21
+Time Slot      : 2:00 PM - 5:00 PM
+--------------------------------------------------------------------
+ID       Product                Category        Unit(LKR)   Qty   Total(LKR)
+--------------------------------------------------------------------
+DRY001   Fresh Full Cream M...  Dairy              550.00     6     3,300.00
+DRY002   Cheddar Cheese Blo...  Dairy            1,450.00     1     1,450.00
+--------------------------------------------------------------------
+Pricing Tier   : Dairy
+Product Total  : LKR     4,750.00
+Discount       : -LKR        0.00
+Delivery Fee   : LKR       400.00
+Tax            : LKR       380.00
+====================================================================
+FINAL PAYABLE  : LKR     5,530.00
+====================================================================
+Thank you for shopping with FreshMart!
+---END_OF_INVOICE---
+====================================================================
+                         FRESHMART GROCERY                          
+                   Freshness Delivered To Your Door                 
+====================================================================
+Invoice Number : INV-00011-9649
+Order ID       : ORD-00011-9649
+Invoice Date   : 2026-12-13 01:45:29
+Order Status   : Placed
+--------------------------------------------------------------------
+CUSTOMER & DELIVERY DETAILS
+Customer Name  : Praveen Rajapaksha
+NIC            : 200267890126
+Contact Number : 0770123410
+Email          : praveen.r@gmail.com
+Address        : 55 Duplication Road, Colombo 04
+Delivery Date  : 2026-12-17
+Time Slot      : 11:00 AM - 2:00 PM
+--------------------------------------------------------------------
+ID       Product                Category        Unit(LKR)   Qty   Total(LKR)
+--------------------------------------------------------------------
+VEG002   Fresh Tomatoes (1kg)   Vegetables         480.00     5     2,400.00
+FRT001   Cavendish Bananas ...  Fruits             420.00     3     1,260.00
+--------------------------------------------------------------------
+Pricing Tier   : Vegetables
+Product Total  : LKR     3,660.00
+Discount       : -LKR        0.00
+Delivery Fee   : LKR       300.00
+Tax            : LKR       183.00
+====================================================================
+FINAL PAYABLE  : LKR     4,143.00
+====================================================================
+Thank you for shopping with FreshMart!
+---END_OF_INVOICE---
+====================================================================
+                         FRESHMART GROCERY                          
+                   Freshness Delivered To Your Door                 
+====================================================================
+Invoice Number : INV-00010-9640
+Order ID       : ORD-00010-9640
+Invoice Date   : 2026-12-13 01:45:29
+Order Status   : Delivered
+--------------------------------------------------------------------
+CUSTOMER & DELIVERY DETAILS
+Customer Name  : Kavindi Senanayake
+NIC            : 199756789015
+Contact Number : 0709012309
+Email          : kavindi.s@gmail.com
+Address        : 19 Highlevel Road, Nugegoda
+Delivery Date  : 2026-12-20
+Time Slot      : 8:00 AM - 11:00 AM
+--------------------------------------------------------------------
+ID       Product                Category        Unit(LKR)   Qty   Total(LKR)
+--------------------------------------------------------------------
+HSE002   Laundry Detergent ...  Household ...    2,200.00     5    11,000.00
+--------------------------------------------------------------------
+Pricing Tier   : Household Essentials
+Product Total  : LKR    11,000.00
+Discount       : -LKR    1,100.00
+Delivery Fee   : LKR       500.00
+Tax            : LKR       990.00
+====================================================================
+FINAL PAYABLE  : LKR    11,390.00
+====================================================================
+Thank you for shopping with FreshMart!
+---END_OF_INVOICE---
+====================================================================
+                         FRESHMART GROCERY                          
+                   Freshness Delivered To Your Door                 
+====================================================================
+Invoice Number : INV-00009-9631
+Order ID       : ORD-00009-9631
+Invoice Date   : 2026-12-13 01:45:29
+Order Status   : Out for Delivery
+--------------------------------------------------------------------
+CUSTOMER & DELIVERY DETAILS
+Customer Name  : Tharindu Bandara
+NIC            : 963456783V
+Contact Number : 0768901208
+Email          : tharindu.b@gmail.com
+Address        : 76 Kurunegala Road, Dambulla
+Delivery Date  : 2026-12-16
+Time Slot      : 2:00 PM - 5:00 PM
+--------------------------------------------------------------------
+ID       Product                Category        Unit(LKR)   Qty   Total(LKR)
+--------------------------------------------------------------------
+HSE003   Paper Towels (4 Ro...  Household ...    1,250.00     4     5,000.00
+--------------------------------------------------------------------
+Pricing Tier   : Household Essentials
+Product Total  : LKR     5,000.00
+Discount       : -LKR        0.00
+Delivery Fee   : LKR       500.00
+Tax            : LKR       500.00
+====================================================================
+FINAL PAYABLE  : LKR     6,000.00
+====================================================================
+Thank you for shopping with FreshMart!
+---END_OF_INVOICE---
+====================================================================
+                         FRESHMART GROCERY                          
+                   Freshness Delivered To Your Door                 
+====================================================================
+Invoice Number : INV-00008-9628
+Order ID       : ORD-00008-9628
+Invoice Date   : 2026-12-13 01:45:29
+Order Status   : Placed
+--------------------------------------------------------------------
+CUSTOMER & DELIVERY DETAILS
+Customer Name  : Mohamed Ashfaq
+NIC            : 200045678914
+Contact Number : 0777890107
+Email          : ashfaq.m@gmail.com
+Address        : 33 Beach Road, Sainthamaruthu
+Delivery Date  : 2026-12-19
+Time Slot      : 11:00 AM - 2:00 PM
+--------------------------------------------------------------------
+ID       Product                Category        Unit(LKR)   Qty   Total(LKR)
+--------------------------------------------------------------------
+DRY002   Cheddar Cheese Blo...  Dairy            1,450.00     3     4,350.00
+--------------------------------------------------------------------
+Pricing Tier   : Dairy
+Product Total  : LKR     4,350.00
+Discount       : -LKR        0.00
+Delivery Fee   : LKR       400.00
+Tax            : LKR       348.00
+====================================================================
+FINAL PAYABLE  : LKR     5,098.00
+====================================================================
+Thank you for shopping with FreshMart!
+---END_OF_INVOICE---
+====================================================================
+                         FRESHMART GROCERY                          
+                   Freshness Delivered To Your Door                 
+====================================================================
+Invoice Number : INV-00007-9591
+Order ID       : ORD-00007-9591
+Invoice Date   : 2026-12-13 01:45:29
+Order Status   : Cancelled
+--------------------------------------------------------------------
+CUSTOMER & DELIVERY DETAILS
+Customer Name  : Dilani Jayawardena
+NIC            : 199934567893
+Contact Number : 0716789006
+Email          : dilani.j@gmail.com
+Address        : 104 Peradeniya Road, Kandy
+Delivery Date  : 2026-12-15
+Time Slot      : 5:00 PM - 8:00 PM
+--------------------------------------------------------------------
+ID       Product                Category        Unit(LKR)   Qty   Total(LKR)
+--------------------------------------------------------------------
+FRT001   Cavendish Bananas ...  Fruits             420.00     6     2,520.00
+--------------------------------------------------------------------
+Pricing Tier   : Fruits
+Product Total  : LKR     2,520.00
+Discount       : -LKR        0.00
+Delivery Fee   : LKR       350.00
+Tax            : LKR       126.00
+====================================================================
+FINAL PAYABLE  : LKR     2,996.00
+====================================================================
+Thank you for shopping with FreshMart!
+---END_OF_INVOICE---
+====================================================================
+                         FRESHMART GROCERY                          
+                   Freshness Delivered To Your Door                 
+====================================================================
+Invoice Number : INV-00006-9565
+Order ID       : ORD-00006-9565
+Invoice Date   : 2026-12-13 01:45:29
+Order Status   : Delivered
+--------------------------------------------------------------------
+CUSTOMER & DELIVERY DETAILS
+Customer Name  : Saman Kumara
+NIC            : 972345672V
+Contact Number : 0775678905
+Email          : saman.kumara@gmail.com
+Address        : 22 Matara Road, Galle
+Delivery Date  : 2026-12-18
+Time Slot      : 8:00 AM - 11:00 AM
+--------------------------------------------------------------------
+ID       Product                Category        Unit(LKR)   Qty   Total(LKR)
+--------------------------------------------------------------------
+VEG003   Red Onions (1kg)       Vegetables         520.00     4     2,080.00
+VEG001   Organic Carrots (5...  Vegetables         350.00     2       700.00
+--------------------------------------------------------------------
+Pricing Tier   : Vegetables
+Product Total  : LKR     2,780.00
+Discount       : -LKR        0.00
+Delivery Fee   : LKR       300.00
+Tax            : LKR       139.00
+====================================================================
+FINAL PAYABLE  : LKR     3,219.00
+====================================================================
+Thank you for shopping with FreshMart!
+---END_OF_INVOICE---
+====================================================================
+                         FRESHMART GROCERY                          
+                   Freshness Delivered To Your Door                 
+====================================================================
+Invoice Number : INV-00005-9532
+Order ID       : ORD-00005-9532
+Invoice Date   : 2026-12-13 01:45:29
+Order Status   : Out for Delivery
+--------------------------------------------------------------------
+CUSTOMER & DELIVERY DETAILS
+Customer Name  : Fathima Rizna
+NIC            : 200123456782
+Contact Number : 0754567804
+Email          : fathima.rizna@gmail.com
+Address        : 15 Main Street, Kalmunai
+Delivery Date  : 2026-12-17
+Time Slot      : 5:00 PM - 8:00 PM
+--------------------------------------------------------------------
+ID       Product                Category        Unit(LKR)   Qty   Total(LKR)
+--------------------------------------------------------------------
+HSE002   Laundry Detergent ...  Household ...    2,200.00     2     4,400.00
+--------------------------------------------------------------------
+Pricing Tier   : Household Essentials
+Product Total  : LKR     4,400.00
+Discount       : -LKR        0.00
+Delivery Fee   : LKR       500.00
+Tax            : LKR       440.00
+====================================================================
+FINAL PAYABLE  : LKR     5,340.00
+====================================================================
+Thank you for shopping with FreshMart!
+---END_OF_INVOICE---
+====================================================================
+                         FRESHMART GROCERY                          
+                   Freshness Delivered To Your Door                 
+====================================================================
+Invoice Number : INV-00004-9513
+Order ID       : ORD-00004-9513
+Invoice Date   : 2026-12-13 01:45:29
+Order Status   : Placed
+--------------------------------------------------------------------
+CUSTOMER & DELIVERY DETAILS
+Customer Name  : Kasun Fernando
+NIC            : 991234561V
+Contact Number : 0763456703
+Email          : kasun.fernando@gmail.com
+Address        : 88 Negombo Road, Wattala
+Delivery Date  : 2026-12-14
+Time Slot      : 2:00 PM - 5:00 PM
+--------------------------------------------------------------------
+ID       Product                Category        Unit(LKR)   Qty   Total(LKR)
+--------------------------------------------------------------------
+DRY001   Fresh Full Cream M...  Dairy              550.00     6     3,300.00
+--------------------------------------------------------------------
+Pricing Tier   : Dairy
+Product Total  : LKR     3,300.00
+Discount       : -LKR        0.00
+Delivery Fee   : LKR       400.00
+Tax            : LKR       264.00
+====================================================================
+FINAL PAYABLE  : LKR     3,964.00
+====================================================================
+Thank you for shopping with FreshMart!
+---END_OF_INVOICE---
+====================================================================
+                         FRESHMART GROCERY                          
+                   Freshness Delivered To Your Door                 
+====================================================================
+Invoice Number : INV-00003-9477
+Order ID       : ORD-00003-9477
+Invoice Date   : 2026-12-13 01:45:29
+Order Status   : Delivered
+--------------------------------------------------------------------
+CUSTOMER & DELIVERY DETAILS
+Customer Name  : Nimali Silva
+NIC            : 199545678912
+Contact Number : 0712345602
+Email          : nimali.silva@gmail.com
+Address        : 45 Kandy Road, Kadawatha
+Delivery Date  : 2026-12-16
+Time Slot      : 11:00 AM - 2:00 PM
+--------------------------------------------------------------------
+ID       Product                Category        Unit(LKR)   Qty   Total(LKR)
+--------------------------------------------------------------------
+FRT002   Red Apples (6 Pack)    Fruits           1,150.00     3     3,450.00
+--------------------------------------------------------------------
+Pricing Tier   : Fruits
+Product Total  : LKR     3,450.00
+Discount       : -LKR        0.00
+Delivery Fee   : LKR       350.00
+Tax            : LKR       172.50
+====================================================================
+FINAL PAYABLE  : LKR     3,972.50
+====================================================================
+Thank you for shopping with FreshMart!
+---END_OF_INVOICE---
+====================================================================
+                         FRESHMART GROCERY                          
+                   Freshness Delivered To Your Door                 
+====================================================================
+Invoice Number : INV-00002-9402
+Order ID       : ORD-00002-9402
+Invoice Date   : 2026-12-13 01:45:29
+Order Status   : Out for Delivery
+--------------------------------------------------------------------
+CUSTOMER & DELIVERY DETAILS
+Customer Name  : Amal Perera
+NIC            : 199812345671
+Contact Number : 0771234501
+Email          : amal.perera@gmail.com
+Address        : 12 Galle Road, Colombo 03
+Delivery Date  : 2026-12-15
+Time Slot      : 8:00 AM - 11:00 AM
+--------------------------------------------------------------------
+ID       Product                Category        Unit(LKR)   Qty   Total(LKR)
+--------------------------------------------------------------------
+VEG002   Fresh Tomatoes (1kg)   Vegetables         480.00     5     2,400.00
+--------------------------------------------------------------------
+Pricing Tier   : Vegetables
+Product Total  : LKR     2,400.00
+Discount       : -LKR        0.00
+Delivery Fee   : LKR       300.00
+Tax            : LKR       120.00
+====================================================================
+FINAL PAYABLE  : LKR     2,820.00
+====================================================================
+Thank you for shopping with FreshMart!
+---END_OF_INVOICE---
+====================================================================
+                         FRESHMART GROCERY                          
+                   Freshness Delivered To Your Door                 
+====================================================================
+Invoice Number : INV-00001-7948
+Order ID       : ORD-00001-7948
+Invoice Date   : 2026-12-13 01:40:57
+Order Status   : Placed
+--------------------------------------------------------------------
+CUSTOMER & DELIVERY DETAILS
+Customer Name  : Nazeer Mohamed Izzath
+NIC            : 200345857496
+Contact Number : 0778596745
+Email          : izzath@gmail.com
+Address        : 203/L KKP Road kalmunai:01
+Delivery Date  : 2026-12-14
+Time Slot      : 11:00 AM - 2:00 PM
+--------------------------------------------------------------------
+ID       Product                Category        Unit(LKR)   Qty   Total(LKR)
+--------------------------------------------------------------------
+VEG001   Organic Carrots (5...  Vegetables         350.00     7     2,450.00
+--------------------------------------------------------------------
+Pricing Tier   : Vegetables
+Product Total  : LKR     2,450.00
+Discount       : -LKR        0.00
+Delivery Fee   : LKR       300.00
+Tax            : LKR       122.50
+====================================================================
+FINAL PAYABLE  : LKR     2,872.50
+====================================================================
+Thank you for shopping with FreshMart!
+---END_OF_INVOICE---
